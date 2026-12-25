@@ -541,10 +541,13 @@ export default function HomePage() {
                       {notice.title}
                     </h3>
                     <p style={{ fontSize: "0.83rem", color: "var(--text-muted)" }}>
-                      Source: {notice.sourceName}
+                      Verified Source: {notice.sourceName}
                     </p>
                   </Link>
                 ))}
+                <Link href="/news#sources" className="text-link" style={{ fontSize: "0.82rem", marginTop: 4 }}>
+                  {t("View monitored sources & automated weekly sync log", "যাচাইকৃত সূত্র তালিকা ও স্বয়ংক্রিয় আপডেট লগ দেখুন")} <ArrowRight size={13} />
+                </Link>
               </div>
             </div>
           </div>

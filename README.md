@@ -10,6 +10,8 @@ A modern, bilingual (English / বাংলা), multi-page academic, research, 
 
 Every push to `main` automatically builds the static export via [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) and deploys to GitHub Pages.
 
+A scheduled workflow ([`.github/workflows/sync-verified-sources.yml`](.github/workflows/sync-verified-sources.yml)) runs every **Sunday at 04:00 UTC (10:00 AM BST)** via [`scripts/sync-sources.mjs`](scripts/sync-sources.mjs) to check allowlisted official sources (`butex.edu.bd`, `oeko-tex.com`) and update `src/data/verified-feed.json`, automatically triggering a fresh GitHub Pages deployment when new verified items appear.
+
 ## Key Features
 
 - **Editorial Design System**: Deep charcoal green (`#172A31`), dark teal (`#29464A`), warm ivory (`#F4F1E9`), light grey (`#D9E0D8`), copper accent (`#C77A46`), refined serif/sans/mono/Bengali typography.

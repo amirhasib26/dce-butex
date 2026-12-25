@@ -1,0 +1,85 @@
+{
+  "lastCheckedAt": "2026-12-25T18:06:00Z",
+  "monitoredSources": [
+    {
+      "id": "butex-dce",
+      "name": "BUTEX Department of DCE",
+      "url": "https://www.butex.edu.bd/ddce/",
+      "scope": "Department announcements, faculty, programmes & publications"
+    },
+    {
+      "id": "butex-academic",
+      "name": "BUTEX Academic Notices",
+      "url": "https://www.butex.edu.bd/academic-notices/",
+      "scope": "Official routines, viva notices, results & academic circulars"
+    },
+    {
+      "id": "butex-admissions",
+      "name": "BUTEX Admissions",
+      "url": "https://www.butex.edu.bd/admissions/",
+      "scope": "Undergraduate & postgraduate admission circulars"
+    },
+    {
+      "id": "oeko-tex-news",
+      "name": "OEKO-TEX® Newsroom",
+      "url": "https://www.oeko-tex.com/en/news/",
+      "scope": "Independent certification & chemical transparency updates"
+    },
+    {
+      "id": "zdhc",
+      "name": "ZDHC Foundation",
+      "url": "https://www.zdhc.org/",
+      "scope": "Independent MRSL, PFAS & wastewater guidelines"
+    },
+    {
+      "id": "iarc",
+      "name": "IARC Monograph No. 99",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK385442/",
+      "scope": "Scientific reference on organic dye chemistry & toxicology"
+    }
+  ],
+  "items": [
+    {
+      "title": "Office Order: Dr. Mohammad Abbas Uddin Shiyak, Associate Professor & Head DoDCE",
+      "sourceName": "BUTEX Official Website",
+      "sourceUrl": "https://www.butex.edu.bd/2026/12/",
+      "publishedDate": "2026-12-22",
+      "category": "BUTEX / DCE"
+    },
+    {
+      "title": "Class Routine of BSc, MSc & PhD in Textile Engineering (Session: January, 2027)",
+      "sourceName": "BUTEX Academic Notices",
+      "sourceUrl": "https://www.butex.edu.bd/academic-notices/",
+      "publishedDate": "2026-12-22",
+      "category": "BUTEX Academic"
+    },
+    {
+      "title": "Corrected Deans List Published — Faculty of Textile Engineering",
+      "sourceName": "BUTEX Academic Notices",
+      "sourceUrl": "https://www.butex.edu.bd/academic-notices/",
+      "publishedDate": "2026-12-20",
+      "category": "BUTEX Academic"
+    },
+    {
+      "title": "OEKO-TEX® Annual Report 2025/2026: Traceability becomes a market requirement",
+      "sourceName": "OEKO-TEX® Newsroom",
+      "sourceUrl": "https://www.oeko-tex.com/en/news/press-releases/oeko-tex-annual-report-2025-2026-traceability-becomes-a-market-requirement/",
+      "publishedDate": "2026-09-02",
+      "category": "Industry Standard"
+    },
+    {
+      "title": "Green Chemistry in the textile and leather industry: innovations, regulation and what is coming next",
+      "sourceName": "OEKO-TEX® Newsroom",
+      "sourceUrl": "https://www.oeko-tex.com/en/news/blog/green-chemistry-in-the-textile-and-leather-industry-innovations-regulation-and-what-is-coming-next/",
+      "publishedDate": "2026-06-04",
+      "category": "Industry Standard"
+    },
+    {
+      "title": "ZDHC Position Paper on PFAS (V2) — Total Fluorine & MRSL V4.0 Roadmap",
+      "sourceName": "ZDHC Foundation",
+      "sourceUrl": "https://www.zdhc.org/fileadmin/user_upload/ZDHC_PFAS_Position_Paper_V2_Nov.pdf",
+      "publishedDate": "2026-11-01",
+      "category": "Industry Standard"
+    }
+  ]
+}

@@ -320,6 +320,67 @@ export const INITIAL_FACULTY: FacultyMember[] = [
 
 export const INITIAL_RESEARCH: ResearchItem[] = [
   {
+    slug: "biodegradability-technical-textiles-review-2026",
+    title: "Biodegradability of technical textiles—A review",
+    domain: "sustainability-environment",
+    status: "published",
+    type: "chapter",
+    year: "2026",
+    authors: ["M. S. Ikbal", "T. Kaiser", "M. A. Uddin"],
+    venueOrGrant: "Technical Textiles for Sustainability, S. S. Muthu (Ed.), Springer, pp. 85–152",
+    doi: "10.1007/978-3-032-29974-1_4",
+    summary:
+      "Comprehensive Springer book chapter reviewing biodegradation mechanisms, testing frameworks, and end-of-life pathways for technical textile polymers and composites.",
+    details: [
+      "Published in Technical Textiles for Sustainability (Cham, Switzerland: Springer, 2026).",
+      "Indexed directly on the official BUTEX DCE publications page (butex.edu.bd/ddce).",
+    ],
+    keywords: ["Biodegradability", "Technical Textiles", "Springer", "Sustainability", "End-of-Life"],
+    verificationStatus: "verified",
+    sourceRef: "https://www.butex.edu.bd/ddce/",
+  },
+  {
+    slug: "color-vision-deficiency-students-bangladesh-2026",
+    title:
+      "Prevalence of color vision deficiency (CVD) among university students in Bangladesh and its impact on learning and daily activities",
+    domain: "dyes-colour",
+    status: "published",
+    type: "publication",
+    year: "2026",
+    authors: ["M. T. Reaz", "S. Sayam", "M. Nahid", "M. Dada", "M. A. Uddin"],
+    venueOrGrant: "The Scientific World Journal (2026)",
+    doi: "10.1155/tswj/7640106",
+    summary:
+      "Investigates colour vision deficiency (CVD) prevalence among university students in Bangladesh and examines implications for colour-critical academic learning and textile shade evaluation.",
+    details: [
+      "Connects directly to visual colour assessment reliability in dyehouses and academic colour-science training.",
+      "Indexed on the official BUTEX DCE publications list.",
+    ],
+    keywords: ["Colour Vision Deficiency", "Colour Assessment", "Education", "Bangladesh"],
+    verificationStatus: "verified",
+    sourceRef: "https://www.butex.edu.bd/ddce/",
+  },
+  {
+    slug: "3d-printing-embroidery-smart-textiles-2026",
+    title: "Review: Integration of 3D printing and embroidery technology in smart textiles functionalities",
+    domain: "materials-polymers",
+    status: "published",
+    type: "publication",
+    year: "2026",
+    authors: ["J. A. Tanha", "S. Sayam", "J. Amin", "A. Siddiqua", "A. Al Mamun", "M. A. Uddin"],
+    venueOrGrant: "Journal of Materials Science, Vol. 61, pp. 17831–17857",
+    doi: "10.1007/s10853-026-12898-3",
+    summary:
+      "Peer-reviewed materials science review examining hybrid additive manufacturing (3D printing) and conductive embroidery for next-generation smart textile devices.",
+    details: [
+      "Expands DCE's materials engineering footprint into smart textiles and functional integration.",
+      "Verified from official BUTEX DCE publication listings.",
+    ],
+    keywords: ["3D Printing", "Smart Textiles", "Embroidery", "Functional Materials", "E-Textiles"],
+    verificationStatus: "verified",
+    sourceRef: "https://www.butex.edu.bd/ddce/",
+  },
+  {
     slug: "smart-dyeing-ai-closed-loop-control",
     title:
       "SMART DYEING: An AI-Driven Closed-Loop Process Control System for Optimizing Resource Consumption in Knit Fabric Dyeing",
@@ -825,6 +886,113 @@ export const COLLABORATIONS = [
 ];
 
 export const INITIAL_NOTICES: NoticeItem[] = [
+  {
+    slug: "office-order-head-dodce-dec-2026",
+    title: "Office Order: Dr. Mohammad Abbas Uddin Shiyak, Associate Professor & Head, DoDCE",
+    category: "Administrative",
+    date: "2026-12-22",
+    summary:
+      "Published on the BUTEX official campus updates feed (December 22, 2026) and indexed on the DCE departmental page.",
+    body: [
+      "Referenced from the official BUTEX December 2026 archive and the DCE departmental updates feed.",
+      "Please consult the primary official BUTEX notice page for the signed office order document and exact terms.",
+    ],
+    sourceName: "BUTEX Official Website (butex.edu.bd/ddce)",
+    sourceUrl: "https://www.butex.edu.bd/ddce/",
+    verificationStatus: "verified",
+  },
+  {
+    slug: "class-routine-jan-2027-session",
+    title: "Class Routine of B.Sc., M.Sc. & Ph.D. in Textile Engineering (Session: January, 2027)",
+    category: "Academic",
+    date: "2026-12-22",
+    summary:
+      "BUTEX Academic Notices published the January 2027 session class routine covering undergraduate, master's, and doctoral programmes.",
+    body: [
+      "Referenced directly from the official BUTEX Academic Notices portal (published December 22, 2026).",
+      "Always download the latest verified PDF directly from BUTEX's official Academic Notices page for departmental room assignments and any subsequent revisions.",
+    ],
+    sourceName: "BUTEX Academic Notices (butex.edu.bd)",
+    sourceUrl: "https://www.butex.edu.bd/academic-notices/",
+    verificationStatus: "verified",
+  },
+  {
+    slug: "winter-vacation-christmas-closure-2026",
+    title: "Notice: University Classes & Offices Closed for Winter Vacation and Christmas",
+    category: "Administrative",
+    date: "2026-12-22",
+    summary:
+      "Official BUTEX notice regarding campus class and office closure for Winter Vacation and Christmas (December 22, 2026).",
+    body: [
+      "Original notice title on BUTEX portal: শীতকালীন ছুটি এবং বড়দিন উপলক্ষ্যে বিশ্ববিদ্যালয়ের ক্লাশ ও অফিসসমূহ বন্ধের নোটিশ.",
+      "Check the official BUTEX December 2026 archive for exact closure and reopening dates.",
+    ],
+    sourceName: "BUTEX December 2026 Archive",
+    sourceUrl: "https://www.butex.edu.bd/2026/12/",
+    verificationStatus: "verified",
+  },
+  {
+    slug: "zdhc-pfas-position-paper-v2-2026",
+    title: "Industry Standard Update: ZDHC Position Paper on PFAS (V2) & Total Fluorine Screening",
+    category: "Research",
+    date: "2026-11-01",
+    summary:
+      "External industry update: ZDHC prohibits intentional PFAS use across textile supply chains, setting Total Fluorine (>50 ppm) screening triggers and a roadmap toward ZDHC MRSL V4.0.",
+    body: [
+      "Source: Stichting ZDHC Foundation (independent international industry framework — not a BUTEX policy).",
+      "Formulations classified as high-risk undergo Total Fluorine and Targeted PFAS testing; low-risk formulations exceeding 50 ppm Total Fluorine trigger mandatory Targeted PFAS analysis for MRSL conformance.",
+    ],
+    sourceName: "ZDHC Foundation (zdhc.org)",
+    sourceUrl: "https://www.zdhc.org/fileadmin/user_upload/ZDHC_PFAS_Position_Paper_V2_Nov.pdf",
+    verificationStatus: "verified",
+  },
+  {
+    slug: "oeko-tex-annual-report-2025-2026",
+    title: "Industry Standard Update: OEKO-TEX® Annual Report 2025/2026 Emphasizes Traceability",
+    category: "Research",
+    date: "2026-09-02",
+    summary:
+      "External certification update: OEKO-TEX® reported 36,592 valid certificates in 2025/2026 (up from 36,543) and noted that ECO PASSPORT certified polymers can highlight recycling claims starting in 2026.",
+    body: [
+      "Source: OEKO-TEX® AG Press Release (independent certification association — not a university certification).",
+      "Relevant to DCE coursework and research on chemical transparency, MRSL conformance, and circular textile supply chains.",
+    ],
+    sourceName: "OEKO-TEX® Newsroom (oeko-tex.com)",
+    sourceUrl:
+      "https://www.oeko-tex.com/en/news/press-releases/oeko-tex-annual-report-2025-2026-traceability-becomes-a-market-requirement/",
+    verificationStatus: "verified",
+  },
+  {
+    slug: "butex-ictse-conference-2026",
+    title: "BUTEX 4th International Conference on Textile Science and Engineering (ICTSE 2026)",
+    category: "Event",
+    date: "2026-06-20",
+    summary:
+      "BUTEX hosted ICTSE 2026 focusing on textile production engineering, management, and sustainability (note: main page cites 20 June 2026; newsite lists 13 June 2026).",
+    body: [
+      "Organized by Bangladesh University of Textiles (BUTEX) to bring together academics, researchers, industry professionals, and policymakers.",
+      "Editorial verification note: check the official ICTSE 2026 proceedings page for exact final dates and published papers.",
+    ],
+    sourceName: "BUTEX ICTSE 2026 Page",
+    sourceUrl: "https://www.butex.edu.bd/conference-2026/",
+    verificationStatus: "verified",
+  },
+  {
+    slug: "oeko-tex-decade-of-eco-passport-2026",
+    title: "Industry Standard Update: A Decade of OEKO-TEX® ECO PASSPORT & Chemical Transparency",
+    category: "Research",
+    date: "2026-05-20",
+    summary:
+      "External update marking 10 years of OEKO-TEX® ECO PASSPORT certification for dyes, pigments, auxiliaries, and textile chemicals, noting major adoption in Asian production hubs.",
+    body: [
+      "Source: OEKO-TEX® AG Press Release (May 20, 2026). Independent external certification system.",
+      "Discusses systemic green chemistry beyond single-substance substitution—covering raw-material purity, worker training, and responsible waste management.",
+    ],
+    sourceName: "OEKO-TEX® Newsroom (oeko-tex.com)",
+    sourceUrl:
+      "https://www.oeko-tex.com/en/news/press-releases/a-decade-of-oeko-tex-eco-passport-raising-the-standard-for-chemical-transparency/",
+    verificationStatus: "verified",
+  },
   {
     slug: "result-bsc-l3-t1-dce",
     title: "Result of B.Sc. in Textile Engineering L3-T1 (Dyes and Chemical)",

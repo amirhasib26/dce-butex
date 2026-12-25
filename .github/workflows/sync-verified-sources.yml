@@ -1,0 +1,37 @@
+name: Sync Verified Sources & Rebuild
+
+on:
+  schedule:
+    # Runs every Sunday at 04:00 UTC (10:00 AM Bangladesh Standard Time)
+    - cron: "0 4 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch latest items from verified sources
+        run: node scripts/sync-sources.mjs
+
+      - name: Commit and push updates if new verified items were added
+        run: |
+          if git diff --quiet src/data/verified-feed.json; then
+            echo "No changes to verified-feed.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/verified-feed.json
+          git commit -m "chore(sources): sync verified external updates [skip ci-check]"
+          git push origin main
