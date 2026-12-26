@@ -1,12 +1,15 @@
 import type { NextConfig } from "next";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+const isStaticExport =
+  process.env.STATIC_EXPORT === "true" ||
+  process.env.GITHUB_ACTIONS === "true" ||
+  Boolean(basePath);
 
 const nextConfig: NextConfig = {
-  output: "export",
+  ...(isStaticExport ? { output: "export" } : {}),
   trailingSlash: true,
-  basePath,
-  assetPrefix: basePath || undefined,
+  ...(basePath ? { basePath, assetPrefix: basePath } : {}),
   images: {
     unoptimized: true,
   },

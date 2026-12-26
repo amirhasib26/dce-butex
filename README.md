@@ -32,14 +32,17 @@ npm install
 npm run dev
 ```
 
-To build the static export locally (for root or subpath hosting):
+To build for production:
 
 ```bash
-# Root path (e.g., Vercel / Netlify / local static server)
+# Native Next.js build (Vercel)
 npm run build
 
-# GitHub Pages subpath
-NEXT_PUBLIC_BASE_PATH=/dce-butex npm run build
+# Static export build to ./out (Netlify / Cloudflare Pages)
+npm run build:static
+
+# GitHub Pages subpath static export
+STATIC_EXPORT=true NEXT_PUBLIC_BASE_PATH=/dce-butex npm run build
 ```
 
 Output is generated in `./out`.

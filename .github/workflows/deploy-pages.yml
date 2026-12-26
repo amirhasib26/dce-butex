@@ -39,6 +39,7 @@ jobs:
 
       - name: Build static export
         env:
+          STATIC_EXPORT: "true"
           NEXT_PUBLIC_BASE_PATH: /dce-butex
         run: npm run build
 
