@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-25T18:06:00Z",
+  "lastCheckedAt": "2026-12-27T11:00:30.899Z",
   "monitoredSources": [
     {
       "id": "butex-dce",
@@ -40,6 +40,160 @@
   ],
   "items": [
     {
+      "title": "Faculty of Textile Chemical Engineering",
+      "sourceName": "BUTEX Academic Notices",
+      "sourceUrl": "https://www.butex.edu.bd/?page_id=6555",
+      "publishedDate": "2026-12-27",
+      "category": "BUTEX Academic"
+    },
+    {
+      "title": "Department of Dyes and Chemical Engineering",
+      "sourceName": "BUTEX Academic Notices",
+      "sourceUrl": "https://www.butex.edu.bd/ddce/",
+      "publishedDate": "2026-12-27",
+      "category": "BUTEX Academic"
+    },
+    {
+      "title": "Class Routine of BSc, MSc &#038; PhD in Textile Engineering (Session: January, 2027)",
+      "sourceName": "BUTEX Academic Notices",
+      "sourceUrl": "https://www.butex.edu.bd/class-routine-of-bsc-msc-phd-in-textile-engineering-session-january-2027/",
+      "publishedDate": "2026-12-27",
+      "category": "BUTEX Academic"
+    },
+    {
+      "title": "Wet Process Dept. Industrial Attachment, Comprehensive Viva of BSc in Textile Engineering L-4 T-2",
+      "sourceName": "BUTEX Academic Notices",
+      "sourceUrl": "https://www.butex.edu.bd/wet-process-dept-industrial-attachment-comprehensive-viva-of-bsc-in-textile-engineering-l-4-t-2/",
+      "publishedDate": "2026-12-27",
+      "category": "BUTEX Academic"
+    },
+    {
+      "title": "Admission Cancellation Notice: BSc in Textile Engineering",
+      "sourceName": "BUTEX Academic Notices",
+      "sourceUrl": "https://www.butex.edu.bd/admission-cancellation-notice-bsc-in-textile-engineering-8/",
+      "publishedDate": "2026-12-27",
+      "category": "BUTEX Academic"
+    },
+    {
+      "title": "Exam Routine of MSc in Textile Engineering (Yarn) 11th Batch, 2nd semester",
+      "sourceName": "BUTEX Academic Notices",
+      "sourceUrl": "https://www.butex.edu.bd/exam-routine-of-msc-in-textile-engineering-yarn-11th-batch-2nd-semester/",
+      "publishedDate": "2026-12-27",
+      "category": "BUTEX Academic"
+    },
+    {
+      "title": "TEM Dept. Project Work, Industrial Attachment, Comprehensive Viva of BSc in Textile Engineering L-4 T-2",
+      "sourceName": "BUTEX Academic Notices",
+      "sourceUrl": "https://www.butex.edu.bd/tem-dept-project-work-industrial-attachment-comprehensive-viva-of-bsc-in-textile-engineering-l-4-t-2/",
+      "publishedDate": "2026-12-27",
+      "category": "BUTEX Academic"
+    },
+    {
+      "title": "Apparel Dept. Project Work, Industrial Attachment, Comprehensive Viva of BSc in Textile Engineering L-4 T-2",
+      "sourceName": "BUTEX Academic Notices",
+      "sourceUrl": "https://www.butex.edu.bd/apparel-dept-comprehensive-viva-of-bsc-in-textile-engineering-l-4-t-2/",
+      "publishedDate": "2026-12-27",
+      "category": "BUTEX Academic"
+    },
+    {
+      "title": "Exam Routine of MSc in Textile Engineering (Fabric) 11th Batch, 2nd semester",
+      "sourceName": "BUTEX Academic Notices",
+      "sourceUrl": "https://www.butex.edu.bd/exam-routine-of-msc-in-textile-engineering-fabric-11th-batch-2nd-semester/",
+      "publishedDate": "2026-12-27",
+      "category": "BUTEX Academic"
+    },
+    {
+      "title": "Fabric Dept. Comprehensive Viva of BSc in Textile Engineering L-4 T-2",
+      "sourceName": "BUTEX Academic Notices",
+      "sourceUrl": "https://www.butex.edu.bd/fabric-dept-comprehensive-viva-of-bsc-in-textile-engineering-l-4-t-2/",
+      "publishedDate": "2026-12-27",
+      "category": "BUTEX Academic"
+    },
+    {
+      "title": "Yarn Dept. Comprehensive Viva of BSc in Textile Engineering L-4 T-2",
+      "sourceName": "BUTEX Academic Notices",
+      "sourceUrl": "https://www.butex.edu.bd/yarn-dept-comprehensive-viva-of-bsc-in-textile-engineering-l-4-t-2/",
+      "publishedDate": "2026-12-27",
+      "category": "BUTEX Academic"
+    },
+    {
+      "title": "Corrected Deans List Published Faculty of Textile Engineering",
+      "sourceName": "BUTEX Academic Notices",
+      "sourceUrl": "https://www.butex.edu.bd/corrected-deans-list-published-faculty-of-textile-engineering/",
+      "publishedDate": "2026-12-27",
+      "category": "BUTEX Academic"
+    },
+    {
+      "title": "Office Order: Faculty Members including Dean's &#038; Registrar (Additional Charge)",
+      "sourceName": "BUTEX Academic Notices",
+      "sourceUrl": "https://www.butex.edu.bd/office-order-faculty-members-including-deans-registrar-additional-charge/",
+      "publishedDate": "2026-12-27",
+      "category": "BUTEX Academic"
+    },
+    {
+      "title": "Office Order: Dr. Mohammad Abbas Uddin Shiyak, Associate Professor &#038; Head DoDCE",
+      "sourceName": "BUTEX Academic Notices",
+      "sourceUrl": "https://www.butex.edu.bd/office-order-dr-mohammad-abbas-uddin-shiyak-associate-professor-head-dodce-2/",
+      "publishedDate": "2026-12-27",
+      "category": "BUTEX Academic"
+    },
+    {
+      "title": "How brands demonstrate product safety through OEKO-TEX® STANDARD 100, Class I certification 20/11/2026 &nbsp;-&nbsp; Blog",
+      "sourceName": "OEKO-TEX® Newsroom",
+      "sourceUrl": "https://www.oeko-tex.com/en/news/blog/how-brands-demonstrate-product-safety-through-oeko-texr-standard-100-class-i-certification/",
+      "publishedDate": "2026-12-27",
+      "category": "Industry Standard"
+    },
+    {
+      "title": "Certifications as a management framework: an interview with mey 28/10/2026 &nbsp;-&nbsp; Blog",
+      "sourceName": "OEKO-TEX® Newsroom",
+      "sourceUrl": "https://www.oeko-tex.com/en/news/blog/certifications-as-a-management-framework-an-interview-with-mey/",
+      "publishedDate": "2026-12-27",
+      "category": "Industry Standard"
+    },
+    {
+      "title": "OEKO-TEX® strengthens its governance and prepares for the future 19/08/2026 &nbsp;-&nbsp; Press releases",
+      "sourceName": "OEKO-TEX® Newsroom",
+      "sourceUrl": "https://www.oeko-tex.com/en/news/press-releases/oeko-tex-strengthens-its-governance-and-prepares-for-the-future/",
+      "publishedDate": "2026-12-27",
+      "category": "Industry Standard"
+    },
+    {
+      "title": "Public Stakeholder Consultation 2026 18/06/2026 &nbsp;-&nbsp; Infocenter",
+      "sourceName": "OEKO-TEX® Newsroom",
+      "sourceUrl": "https://www.oeko-tex.com/en/news/infocenter/public-stakeholder-consultation-2026/",
+      "publishedDate": "2026-12-27",
+      "category": "Industry Standard"
+    },
+    {
+      "title": "A decade of OEKO-TEX® ECO PASSPORT: Raising the standard for chemical transparency 20/05/2026 &nbsp;-&nbsp; Press releases",
+      "sourceName": "OEKO-TEX® Newsroom",
+      "sourceUrl": "https://www.oeko-tex.com/en/news/press-releases/a-decade-of-oeko-tex-eco-passport-raising-the-standard-for-chemical-transparency/",
+      "publishedDate": "2026-12-27",
+      "category": "Industry Standard"
+    },
+    {
+      "title": "ECO PASSPORT Findings 2025 20/05/2026 &nbsp;-&nbsp; Infocenter",
+      "sourceName": "OEKO-TEX® Newsroom",
+      "sourceUrl": "https://www.oeko-tex.com/en/news/infocenter/eco-passport-findings-2025/",
+      "publishedDate": "2026-12-27",
+      "category": "Industry Standard"
+    },
+    {
+      "title": "Behind the label: How Pampers ensures the safety of baby products through OEKO-TEX® STANDARD 100 certification 11/05/2026 &nbsp;-&nbsp; Blog",
+      "sourceName": "OEKO-TEX® Newsroom",
+      "sourceUrl": "https://www.oeko-tex.com/en/news/blog/behind-the-label-how-pampers-ensures-the-safety-of-baby-products-through-oeko-tex-standard-100-certification/",
+      "publishedDate": "2026-12-27",
+      "category": "Industry Standard"
+    },
+    {
+      "title": "Office Order: Professor Dr. Engr. Md. Zulhash Uddin, Vice Chancellor",
+      "sourceName": "BUTEX Official Website",
+      "sourceUrl": "https://www.butex.edu.bd/office-order-professor-dr-engr-md-zulhash-uddin-vice-chancellor/",
+      "publishedDate": "2026-12-22",
+      "category": "BUTEX / DCE"
+    },
+    {
       "title": "Office Order: Dr. Mohammad Abbas Uddin Shiyak, Associate Professor & Head DoDCE",
       "sourceName": "BUTEX Official Website",
       "sourceUrl": "https://www.butex.edu.bd/2026/12/",
@@ -61,6 +215,13 @@
       "category": "BUTEX Academic"
     },
     {
+      "title": "ZDHC Position Paper on PFAS (V2) — Total Fluorine & MRSL V4.0 Roadmap",
+      "sourceName": "ZDHC Foundation",
+      "sourceUrl": "https://www.zdhc.org/fileadmin/user_upload/ZDHC_PFAS_Position_Paper_V2_Nov.pdf",
+      "publishedDate": "2026-11-01",
+      "category": "Industry Standard"
+    },
+    {
       "title": "OEKO-TEX® Annual Report 2025/2026: Traceability becomes a market requirement",
       "sourceName": "OEKO-TEX® Newsroom",
       "sourceUrl": "https://www.oeko-tex.com/en/news/press-releases/oeko-tex-annual-report-2025-2026-traceability-becomes-a-market-requirement/",
@@ -72,13 +233,6 @@
       "sourceName": "OEKO-TEX® Newsroom",
       "sourceUrl": "https://www.oeko-tex.com/en/news/blog/green-chemistry-in-the-textile-and-leather-industry-innovations-regulation-and-what-is-coming-next/",
       "publishedDate": "2026-06-04",
-      "category": "Industry Standard"
-    },
-    {
-      "title": "ZDHC Position Paper on PFAS (V2) — Total Fluorine & MRSL V4.0 Roadmap",
-      "sourceName": "ZDHC Foundation",
-      "sourceUrl": "https://www.zdhc.org/fileadmin/user_upload/ZDHC_PFAS_Position_Paper_V2_Nov.pdf",
-      "publishedDate": "2026-11-01",
       "category": "Industry Standard"
     }
   ]
